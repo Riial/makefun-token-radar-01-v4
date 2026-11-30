@@ -1,8 +1,8 @@
 # Token Radar v4
 
 [![token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
-[![rank](https://make.fun/badge/token-radar-01/powpowjinx1010/makefun-token-radar-01-v4/rank.svg)](https://make.fun/bounty/token-radar-01)
-[![reward](https://make.fun/badge/token-radar-01/powpowjinx1010/makefun-token-radar-01-v4/reward.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/Riial/makefun-token-radar-01-v4/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/Riial/makefun-token-radar-01-v4/reward.svg)](https://make.fun/bounty/token-radar-01)
 
 Every rankable pre-token protocol in the sealed snapshot, ranked by what a token launch would be worth.
 
